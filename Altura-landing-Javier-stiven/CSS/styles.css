@@ -1,0 +1,469 @@
+:root {
+    --color-bg:#0F1720;
+    --color-surface:#1A2535;
+    --color-footer:#131D2A;
+    --color-accent:#FFB347;
+    --color-text:#FFFFFF;
+    --color-muted:#94A3B8;
+    --color-on-accent:#0F1720;
+    --color-crema: #020020;
+    --color-error:#FF6B6B;
+    --color-azul-noche: #14213D;
+    --color-verde-ruta: #1E7A4F;
+    --color-verde-claro: #D7F4E8;
+    --color-naranja-pedal: #F4A261;
+    --color-amarillo-farol: #FFD166;
+    --bs-crema: #FAF6EF;
+    --bs-azul-noche: #14213D;
+    --bs-verde-ruta: #1E7A4F;
+    --bs-verde-claro: #D7F4E8;
+    --bs-naranja-pedal: #F4A261;
+    --bs-amarillo-farol: #FFD166;
+    --bs-font-montserrat: "Montserrat", sans-serif;
+    --bs-font-open-sans: "Open Sans", sans-serif;
+    --bs-font-sans-serif: var(--bs-font-open-sans);
+    --color-gris-asfalto: #5B6470;
+    --color-borde: #E4E7EB;
+    --bs-primary: var(--bs-verde-ruta);
+    --bs-primary-rgb: 30, 122, 79;
+    --bs-warning: var(--bs-amarillo-farol);
+    --bs-warning-rgb: 255, 209, 102;
+    --bs-success: var(--bs-verde-ruta);
+    --bs-success-rgb: 30, 122, 79;
+    --bs-body-font-family: var(--bs-font-open-sans);
+    --bs-body-color: var(--bs-azul-noche);
+    --bs-body-color-rgb: 20, 33, 61;
+    --bs-body-bg: var(--bs-crema);
+    --bs-link-color: var(--bs-verde-ruta);
+    --bs-link-color-rgb: 30, 122, 79;
+    --bs-link-hover-color: #17613E;
+    --bs-link-hover-color-rgb: 23, 97, 62;
+    --bs-border-radius: 0.75rem;
+    --bs-border-radius-sm: 0.5rem;
+    --bs-border-radius-lg: 1rem;
+    --bs-border-radius-xl: 1.25rem;
+    --bs-border-radius-xxl: 1.5rem;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+.container{
+    background-color: var(--color-bg);
+}
+title{
+    color: var(--bs-azul-noche);
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-azul-noche);
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-azul-noche);
+    font-family: "Montserrat", sans-serif;
+}
+
+h2 {
+    color: var(--color-accent);
+}
+
+.site-navbar {
+    background-color: var(--color-azul-noche);
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.site-navbar .navbar-brand {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    font-weight: 700;
+}
+
+.brand-icon {
+    color: var(--color-verde-claro);
+    font-size: 0.85em;
+}
+
+.site-navbar .nav-link {
+    border-radius: 4px;
+    color: #ee0707;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    transition: background-color 200ms ease-out, color 200ms ease-out;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus-visible {
+    background-color: #263A5E;
+    color: #FFFFFF;
+}
+
+.site-navbar .nav-link.active {
+    color: var(--color-verde-claro);
+    font-weight: 700;
+}
+
+.section-heading {
+    margin-bottom: 1rem;
+    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.presentacion-panel {
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(20, 33, 61, 0.07);
+    transition: opacity 600ms ease-out, transform 600ms ease-out;
+}
+
+.presentacion-panel h2 {
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+}
+
+.presentacion-panel > p:not(.presentacion-etiqueta) {
+    max-width: 48rem;
+}
+
+.presentacion-etiqueta {
+    color: var(--color-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.portada {
+    overflow: hidden;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--color-azul-noche);
+    box-shadow: 0 12px 30px rgba(20, 33, 61, 0.18);
+    color: #FFFFFF;
+}
+
+.portada h2 {
+    color: #FFFFFF;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.12;
+}
+
+.portada .presentacion-etiqueta {
+    color: var(--color-verde-claro);
+}
+
+.portada .btn-outline-success {
+    --bs-btn-color: var(--color-verde-claro);
+    --bs-btn-border-color: var(--color-verde-claro);
+    --bs-btn-hover-color: var(--color-azul-noche);
+    --bs-btn-hover-bg: var(--color-verde-claro);
+    --bs-btn-hover-border-color: var(--color-verde-claro);
+    --bs-btn-active-color: var(--color-azul-noche);
+    --bs-btn-active-bg: #B8E9D2;
+    --bs-btn-active-border-color: #B8E9D2;
+}
+
+.portada-imagen {
+    min-height: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.benefit-icon {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--color-verde-claro);
+    color: var(--color-accent);
+    font-size: 1.25rem;
+}
+
+.contact-icon {
+    color: var(--color-accent);
+}
+
+.btn {
+    border-radius: 999px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.btn-primary,
+.btn-success {
+    --bs-btn-color: #fbfbfb;
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent);
+    --bs-btn-hover-bg: #ff9900;
+    --bs-btn-hover-border-color: #ff8000;
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-active-bg: #14213D;
+    --bs-btn-active-border-color: #14213D;
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-focus-shadow-rgb: 30, 122, 79;
+}
+
+.btn-outline-primary,
+.btn-outline-success {
+    --bs-btn-color: var(--color-accent);
+    --bs-btn-border-color: var(--color-verde-ruta);
+    --bs-btn-hover-bg: var(--color-verde-ruta);
+    --bs-btn-hover-border-color: var(--color-verde-ruta);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-active-bg: #17613E;
+    --bs-btn-active-border-color: #17613E;
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-focus-shadow-rgb: 30, 122, 79;
+}
+
+.btn-pedal {
+    --bs-btn-color: var(--color-azul-noche);
+    --bs-btn-bg: var(--color-naranja-pedal);
+    --bs-btn-border-color: var(--color-naranja-pedal);
+    --bs-btn-hover-color: var(--color-azul-noche);
+    --bs-btn-hover-bg: #E58B3F;
+    --bs-btn-hover-border-color: #E58B3F;
+    --bs-btn-active-color: var(--color-azul-noche);
+    --bs-btn-active-bg: #D97721;
+    --bs-btn-active-border-color: #D97721;
+    --bs-btn-focus-shadow-rgb: 244, 162, 97;
+}
+
+.servicio-card {
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(20, 33, 61, 0.08);
+}
+
+.route-card-image {
+    height: 10rem;
+    object-fit: cover;
+}
+
+.fleet-card-image {
+    height: 12rem;
+    padding: 0.75rem;
+    background-color: transparent;
+    object-fit: contain;
+}
+
+.card-title,
+.servicio-card h3 {
+    color: var(--color-azul-noche);
+    font-size: 1.15rem;
+}
+
+.card-text,
+.servicio-card p {
+    color: var(--color-gris-asfalto);
+}
+
+.fleet-card-price {
+    margin-bottom: 1rem;
+    color: var(--color-verde-ruta);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.fleet-card-price span {
+    color: var(--color-gris-asfalto);
+    font-family: "Open Sans", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.promo-image {
+    height: clamp(18rem, 38vw, 30rem);
+    background-color: var(--color-azul-noche);
+    filter: brightness(0.72);
+    object-fit: cover;
+}
+
+.promo-caption {
+    max-width: 48rem;
+    margin: 0 auto;
+    border-radius: 0.75rem;
+    background-color: rgba(20, 33, 61, 0.82);
+    color: #FFFFFF;
+    padding: 1rem 1.25rem;
+}
+
+.promo-caption h2 {
+    color: #FFFFFF;
+    font-size: clamp(1.1rem, 3vw, 2rem);
+}
+
+.servicio-icono {
+    border-radius: 999px;
+    background-color: #EAF5F0;
+    color: var(--color-verde-ruta);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.4rem 0.75rem;
+}
+
+.pasos-alquiler li {
+    position: relative;
+    min-height: 8rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    background-color: var(--color-crema);
+    color: var(--color-gris-asfalto);
+    counter-increment: pasos;
+    padding: 3rem 1rem 1rem;
+}
+
+.pasos-alquiler {
+    counter-reset: pasos;
+}
+
+.pasos-alquiler li::before {
+    position: absolute;
+    top: 0.75rem;
+    left: 1rem;
+    color: var(--color-verde-ruta);
+    content: "0" counter(pasos);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.pasos-alquiler li span {
+    color: var(--color-azul-noche);
+    font-weight: 700;
+}
+
+.presentacion-panel#encuentranos {
+    background: linear-gradient(135deg, #FFFFFF, #F0F7F3);
+}
+
+.presentacion.reveal-ready .presentacion-panel:not(.is-visible):not(:focus-within) {
+    opacity: 0;
+    transform: translateY(1.5rem);
+}
+
+.presentacion-panel.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.pricing-table {
+    --bs-table-color: var(--color-azul-noche);
+    --bs-table-bg: #FFFFFF;
+    --bs-table-striped-bg: #F0F7F3;
+    --bs-table-striped-color: var(--color-azul-noche);
+    --bs-table-hover-bg: #EAF5F0;
+    --bs-table-hover-color: var(--color-azul-noche);
+    width: 100%;
+    margin: 1rem 0;
+    border-collapse: collapse;
+    border-color: var(--color-borde);
+    background-color: #FFFFFF;
+}
+
+.pricing-table > :not(caption) > * > * {
+    border: 1px solid var(--color-gris-asfalto);
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.pricing-table caption {
+    color: var(--color-gris-asfalto);
+}
+
+.pricing-table thead th {
+    background-color: var(--color-azul-noche);
+    color: #FFFFFF;
+}
+
+.info-panel {
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 14px rgba(20, 33, 61, 0.08);
+}
+
+.tarifas-logo {
+    width: clamp(6rem, 15vw, 9rem);
+    animation: entrada-imagen-tarifas 600ms ease-out both;
+}
+
+@keyframes entrada-imagen-tarifas {
+    from { opacity: 0; transform: scale(0.75); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+fieldset {
+    margin-bottom: 1.5rem;
+    border: 2px solid var(--color-azul-noche);
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    padding: 1rem;
+}
+
+legend {
+    color: var(--color-verde-ruta);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    padding: 0 0.5rem;
+}
+
+form label {
+    font-weight: 600;
+}
+
+.form-options {
+    margin-bottom: 1rem;
+}
+
+.form-label--inline {
+    display: inline;
+    font-weight: 400;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(30, 122, 79, 0.25);
+}
+
+.whatsapp-flotante {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.site-footer {
+    border-top: 1px solid var(--color-gris-asfalto);
+    color: var(--color-gris-asfalto);
+}
+
+.footer-block h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+.footer-block p {
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .presentacion-panel {
+        transition: none;
+        transform: none;
+    }
+
+    .tarifas-logo {
+        animation: none;
+    }
+}
