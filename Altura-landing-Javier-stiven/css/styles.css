@@ -111,7 +111,28 @@ section, .testimonial-card { scroll-margin-top: 1rem; }
 .featured .avatar, .price-badge { background: var(--color-on-accent); color: var(--color-accent); }
 .testimonial-nav { display: flex; justify-content: center; gap: .65rem; margin-top: 1.25rem; }
 .testimonial-nav a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--color-surface); font-size: .86rem; font-weight: 700; }
-.testimonial-nav a:hover, .testimonials:has(.testimonial-card:target:first-child) a[href="#testimonial-1"], .testimonials:has(.testimonial-card:target:nth-child(2)) a[href="#testimonial-2"], .testimonials:has(.testimonial-card:target:nth-child(3)) a[href="#testimonial-3"] { background: var(--color-accent); color: var(--color-on-accent); }
+.testimonial-nav a:hover { box-shadow: inset 0 0 0 1px var(--color-accent); }
+
+.testimonial-card:target,
+.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child,
+.testimonials:not(:has(.testimonial-card:target)) .testimonial-nav a:first-child,
+.testimonials:has(.testimonial-card:target:nth-child(1)) .testimonial-nav a:nth-child(1),
+.testimonials:has(.testimonial-card:target:nth-child(2)) .testimonial-nav a:nth-child(2),
+.testimonials:has(.testimonial-card:target:nth-child(3)) .testimonial-nav a:nth-child(3) {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.testimonial-card:target :is(p, blockquote),
+.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child :is(p, blockquote) {
+  color: var(--color-on-accent);
+}
+
+.testimonial-card:target .avatar,
+.testimonial-list:not(:has(.testimonial-card:target)) .testimonial-card:first-child .avatar {
+  background: var(--color-on-accent);
+  color: var(--color-accent);
+}
 .pricing > header { text-align: center; }
 .pricing-list { display: grid; gap: 1.25rem; margin-top: 2.75rem; }
 .price-card { display: flex; flex-direction: column; padding: clamp(1.2rem, 2.4vw, 2rem); }
